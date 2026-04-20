@@ -1,30 +1,30 @@
-# Sweat Compiler Project
+# Sweat Programming Language & Compiler
 
-The Sweat compiler is a cutting-edge tool designed to optimize coding workflow by automating repetitive tasks and enhancing productivity. This project is aimed at developers who seek to streamline their coding process and improve overall efficiency.
+A Rust-based compiler for the Sweat programming language.
 
-## Features
-- Easy to use
-- Customizable settings
-- Supports multiple programming languages
-- Integrated debugging tools
-- Fast and reliable performance
+## Project Structure
 
-## Installation
-To install the Sweat compiler, follow the steps below:
+- `src/lexer/` - Tokenization and lexical analysis
+- `src/parser/` - Syntax analysis and AST generation
+- `src/semantic/` - Type checking and semantic analysis
+- `src/codegen/` - Code generation
+- `src/optimizer/` - Optimization passes
+- `src/error/` - Error handling and diagnostics
+- `tests/` - Test suite
+- `examples/` - Example programs
 
-1. Clone the repository: `git clone https://github.com/santeripaakala-svg/sweat`
-2. Navigate to the project directory: `cd sweat`
-3. Run the installation script: `./install.sh`
+## Building
 
-## Usage
-Once installed, you can start using the Sweat compiler by running:
+\`\`\`bash
+cargo build
+\`\`\`
 
-```bash
-sweat run your_code_file.ext
-```
+## Running Tests
 
-## Contributing
-We welcome contributions! Please read our [contributing guidelines](CONTRIBUTING.md) before getting started.
+\`\`\`bash
+cargo test
+\`\`\`
 
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+## Documentation
+
+See \`docs/\` for detailed documentation on the compiler architecture and language specification.

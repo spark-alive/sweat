@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello, Sweat Rust Compiler!");
+    println!("Sweat Compiler v0.1.0");
 }

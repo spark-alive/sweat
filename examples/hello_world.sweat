@@ -1,0 +1,15 @@
+// Example Sweat program
+// Hello World in Sweat
+
+fn main() {
+    let greeting = "Hello, Sweat!";
+    print(greeting);
+}
+
+fn factorial(n) {
+    if n <= 1 {
+        return 1;
+    } else {
+        return n * factorial(n - 1);
+    }
+}
